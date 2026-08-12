@@ -1,4 +1,4 @@
-package networkIO;
+package networkIO_v1;
 
 import java.net.Socket;
 import java.io.PrintWriter;
@@ -22,15 +22,16 @@ public class ServerConnection extends Thread {
 			pr.flush();
 			pr.println("first message from server");
 			pr.flush();
-			System.out.println("waiting for client response...");
+			
+			System.out.println(socketIn.nextLine());
 			
 			while(true) {
-				String line = socketIn.nextLine();
-				System.out.println("client message: " + line);
 				System.out.print(">");
 				pr.println(userInput.nextLine());
 				pr.flush();
 				System.out.println("waiting for client response...");
+				String line = socketIn.nextLine();
+				System.out.println("client message: " + line);
 			}
 		}
 		catch(IOException e) {

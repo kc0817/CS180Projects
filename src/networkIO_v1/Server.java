@@ -1,4 +1,4 @@
-package networkIO;
+package networkIO_v1;
 
 import java.util.ArrayList;
 import java.net.Socket;
@@ -7,7 +7,7 @@ import java.io.IOException;
 
 public class Server {
 	public static final String dns = "localhost";
-	public static final int port = 4242;
+	public static final int port = 4243;
 	public static final int maxClients = 3;
 	
 	private ArrayList<ServerConnection> clientConnections;
