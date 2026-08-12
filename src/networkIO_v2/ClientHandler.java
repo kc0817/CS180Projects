@@ -9,7 +9,7 @@ public class ClientHandler extends Thread {
 	private Socket socket;
 	private Scanner sc;
 	private PrintWriter pw;
-	private int id;
+	public final int id;
 	private Transmitter transmitter;
 	
 	public ClientHandler(Socket socket, int id, Transmitter transmitter) throws IOException {
@@ -32,6 +32,7 @@ public class ClientHandler extends Thread {
 			
 		} finally {
 			shutdown();
+			transmitter.removeClient(id);
 		}
 	}
 	
