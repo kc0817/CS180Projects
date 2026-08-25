@@ -16,17 +16,6 @@ import java.util.Stack;
 import java.util.Deque;
 
 public class Test{
+	private int b;
 	
-	public class Test2 {
-		public void hi() {
-			System.out.println("hi");
-		}
-	}
-	
-	public void init() {
-		Test2 test2 = new Test2();
-	}
-//	public static void main(String[] args) {
-//		Test2 test2 = new Test2();
-//	}
 }

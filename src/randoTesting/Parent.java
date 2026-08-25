@@ -1,14 +1,13 @@
 package randoTesting;
 
 public class Parent {
-	public static void a() {
-		
+	public static int b() {
+		return 1;
 	}
-	
-	public int a;
-	
-	public void test() {
-		Test test = new Test();
-		Test.Test2 test2 = test.new Test2();
+
+
+	public static void main(String[] args) {
+		Child p = new Child();
+		System.out.println(p.b());
 	}
 }
